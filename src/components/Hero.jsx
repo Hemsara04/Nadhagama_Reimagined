@@ -1,7 +1,7 @@
 import { useRef } from 'react'
 import gsap from 'gsap'
 import { useGSAP } from '@gsap/react'
-import { FESTIVAL, PORTAL_URL } from '../data'
+import { FESTIVAL } from '../data'
 import Magnetic from './Magnetic'
 import { ArrowIcon } from './Nav'
 import { asset } from '../asset'
@@ -254,9 +254,9 @@ export default function Hero({ ready }) {
             <em>{FESTIVAL.dates}</em>
           </p>
           <Magnetic>
-            <a className="pill pill--gold" href={PORTAL_URL} target="_blank" rel="noreferrer" data-cursor="Join">
+            <button type="button" className="pill pill--gold" data-cursor="Join">
               Pre Register <ArrowIcon />
-            </a>
+            </button>
           </Magnetic>
         </div>
       </div>

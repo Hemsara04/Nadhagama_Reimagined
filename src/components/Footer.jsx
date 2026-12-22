@@ -1,5 +1,3 @@
-import { PORTAL_URL } from '../data'
-
 export default function Footer() {
   return (
     <footer className="footer">
@@ -7,11 +5,11 @@ export default function Footer() {
       <div className="footer__row">
         <span className="footer__since">Since 2018</span>
         <nav className="footer__links" aria-label="Footer">
-          <a href={PORTAL_URL} target="_blank" rel="noreferrer">Portal</a>
+          <button type="button">Portal</button>
           <i>•</i>
-          <a href="https://naadhagama.lk/privacy-policy">Privacy Policy</a>
+          <button type="button">Privacy Policy</button>
           <i>•</i>
-          <a href="https://naadhagama.lk/terms-and-conditions">Terms & Conditions</a>
+          <button type="button">Terms & Conditions</button>
         </nav>
         <a href="#top" className="footer__top">
           Back to top ↑

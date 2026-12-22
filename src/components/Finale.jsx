@@ -2,7 +2,7 @@ import { lazy, Suspense, useRef } from 'react'
 import gsap from 'gsap'
 import { SplitText } from 'gsap/SplitText'
 import { useGSAP } from '@gsap/react'
-import { FESTIVAL, PORTAL_URL } from '../data'
+import { FESTIVAL } from '../data'
 import Magnetic from './Magnetic'
 import { ArrowIcon } from './Nav'
 import { asset } from '../asset'
@@ -51,9 +51,9 @@ export default function Finale() {
           {FESTIVAL.place} · {FESTIVAL.dates}
         </p>
         <Magnetic>
-          <a className="pill pill--gold pill--lg" href={PORTAL_URL} target="_blank" rel="noreferrer" data-cursor="Join">
+          <button type="button" className="pill pill--gold pill--lg" data-cursor="Join">
             Pre Register <ArrowIcon />
-          </a>
+          </button>
         </Magnetic>
       </div>
     </section>

@@ -471,7 +471,8 @@ button {
   opacity: 0;
   transition: opacity 0.6s 0.5s;
 }
-.nav.is-open .nav__sheet a {
+.nav.is-open .nav__sheet a,
+.nav.is-open .nav__sheet .pill {
   opacity: 1;
   transform: none;
 }
@@ -1354,7 +1355,12 @@ button {
   font-style: normal;
   color: var(--gold);
 }
+.footer__links button {
+  letter-spacing: inherit;
+  text-transform: inherit;
+}
 .footer__links a:hover,
+.footer__links button:hover,
 .footer__top:hover {
   color: var(--gold);
 }

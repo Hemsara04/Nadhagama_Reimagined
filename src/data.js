@@ -1,7 +1,5 @@
 import { asset } from './asset'
 
-export const PORTAL_URL = 'https://portal.naadhagama.lk/'
-
 export const FESTIVAL = {
   title: 'Naadha Gama Festival 2027',
   place: 'Nuwara Eliya',

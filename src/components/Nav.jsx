@@ -1,6 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
 import gsap from 'gsap'
-import { PORTAL_URL } from '../data'
 import Magnetic from './Magnetic'
 import { asset } from '../asset'
 
@@ -56,9 +55,9 @@ export default function Nav({ ready }) {
       </nav>
       <div className="nav__actions">
         <Magnetic>
-          <a href={PORTAL_URL} className="pill pill--ghost" target="_blank" rel="noreferrer">
+          <button type="button" className="pill pill--ghost">
             <TicketIcon /> Portal
-          </a>
+          </button>
         </Magnetic>
         <button className="nav__burger" aria-label="Menu" aria-expanded={open} onClick={() => setOpen((o) => !o)}>
           <span />
@@ -73,9 +72,9 @@ export default function Nav({ ready }) {
             {label}
           </a>
         ))}
-        <a href={PORTAL_URL} className="pill pill--gold" target="_blank" rel="noreferrer" style={{ '--i': LINKS.length }}>
+        <button type="button" className="pill pill--gold" style={{ '--i': LINKS.length }}>
           Pre Register
-        </a>
+        </button>
       </div>
     </header>
   )

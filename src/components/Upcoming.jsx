@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import gsap from 'gsap'
 import { useGSAP } from '@gsap/react'
-import { FESTIVAL, PORTAL_URL } from '../data'
+import { FESTIVAL } from '../data'
 import Magnetic from './Magnetic'
 import { ArrowIcon } from './Nav'
 
@@ -75,10 +75,10 @@ export default function Upcoming() {
 
       <div className="upcoming__stage">
         <article className="upcoming__card" ref={card} data-cursor="Pre Register">
-          <a href={PORTAL_URL} target="_blank" rel="noreferrer" className="poster">
+          <div className="poster">
             <img src={FESTIVAL.poster} alt="Naadha Gama Festival of Music 2027 poster — Nuwara Eliya, 4th to 6th February" />
             <span className="poster__sheen" />
-          </a>
+          </div>
           <div className="upcoming__info">
             <div>
               <h3>{FESTIVAL.title}</h3>
@@ -87,9 +87,9 @@ export default function Upcoming() {
               </p>
             </div>
             <Magnetic>
-              <a className="pill pill--gold" href={PORTAL_URL} target="_blank" rel="noreferrer">
+              <button type="button" className="pill pill--gold">
                 Pre Register <ArrowIcon />
-              </a>
+              </button>
             </Magnetic>
           </div>
         </article>
